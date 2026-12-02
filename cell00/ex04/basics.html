@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Basics</title>
+    <style>
+        body {
+            background-color: pink;
+            margin: 0;
+            padding: 16px;
+        }
+        h1 {
+            color: white;
+            text-align: center;
+            font-size: 3em;
+        }
+        .shops {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+        .shop-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .shop-item img {
+            height: 200px;
+            object-fit: cover;
+        }
+        .footer {
+            text-align: right;
+            font-style: italic;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>Basics &amp; Home!</h1>
+
+    <div class="shops">
+        <div class="shop-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+            <a href="https://www.amazon.com">Amazon</a>
+        </div>
+        <div class="shop-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Shopee.svg" alt="Shopee">
+            <a href="https://shopee.co.th">Shopee</a>
+        </div>
+    </div>
+
+    <hr>
+
+    <p class="footer">&copy; csaidam 2026</p>
+</body>
+</html>
