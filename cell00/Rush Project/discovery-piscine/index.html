@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundCraft Music</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="#home" class="brand">SoundCraft</a>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#instruments">Instruments</a>
+            <a href="#about">About</a>
+        </nav>
+        <button id="theme-toggle" type="button">Dark Mode</button>
+    </header>
+
+    <main>
+        <section id="home" class="section hero">
+            <h1>SoundCraft Music Store</h1>
+            <p>Simple and reliable instruments for everyday practice and stage play.</p>
+            <a href="#instruments" class="cta-btn">Browse Instruments</a>
+        </section>
+
+        <section id="instruments" class="section">
+            <h2>Featured Instruments</h2>
+            <div class="grid">
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Acoustic_guitar.jpg/640px-Acoustic_guitar.jpg" alt="Acoustic Guitar">
+                    <h3>Acoustic Guitar</h3>
+                    <p class="price">$250</p>
+                    <button type="button" class="add-btn" data-name="Acoustic Guitar" data-price="250">Add Item</button>
+                </article>
+
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Electric_guitar.jpg/640px-Electric_guitar.jpg" alt="Electric Guitar">
+                    <h3>Electric Guitar</h3>
+                    <p class="price">$420</p>
+                    <button type="button" class="add-btn" data-name="Electric Guitar" data-price="420">Add Item</button>
+                </article>
+
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Digital_piano.jpg/640px-Digital_piano.jpg" alt="Digital Piano">
+                    <h3>Digital Piano</h3>
+                    <p class="price">$650</p>
+                    <button type="button" class="add-btn" data-name="Digital Piano" data-price="650">Add Item</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="section about-box">
+            <h2>About &amp; Selected Items</h2>
+            <p>We curate essential instruments for students, home players, and live performers.</p>
+            <div class="summary">
+                <p><strong>Selected items:</strong> <span id="selected-count">0</span></p>
+                <p><strong>Total:</strong> $<span id="total-price">0</span></p>
+                <button id="clear-btn" type="button">Clear Selection</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
