@@ -38,6 +38,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
     gap: 12px;
     padding: 12px 24px;
     background-color: var(--surface);
@@ -75,6 +76,12 @@ button, .cta-btn {
     text-decoration: none;
     cursor: pointer;
     font-size: 0.95rem;
+}
+
+.nav-cart {
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--text);
 }
 
 .section {
