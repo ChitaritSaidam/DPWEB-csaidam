@@ -140,7 +140,10 @@ button, .cta-btn {
     border-radius: 8px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 768px)     
+    .section {
+        scroll-margin-top: 140px;
+    }{
     .grid {
         grid-template-columns: 1fr;
     }
