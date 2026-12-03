@@ -39,9 +39,9 @@ addButtons.forEach((btn) => {
 
         if (totalPriceEl) {
             totalPriceEl.textContent = totalPrice;
-            navCountEl.textContent = selectedCount;
-            navTotalEl.textContent = totalPrice;
         }
+        navCountEl.textContent = selectedCount;
+        navTotalEl.textContent = totalPrice;
     });
 });
 
@@ -58,8 +58,8 @@ if (clearBtn) {
         }
         if (totalPriceEl) {
             totalPriceEl.textContent = "0";
-            navCountEl.textContent = "0";
-            navTotalEl.textContent = "0";
         }
+        navCountEl.textContent = "0";
+        navTotalEl.textContent = "0";
     });
 }
