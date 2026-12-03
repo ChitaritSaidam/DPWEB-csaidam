@@ -4,6 +4,8 @@ const clearBtn = document.getElementById("clear-btn");
 const selectedCountEl = document.getElementById("selected-count");
 const totalPriceEl = document.getElementById("total-price");
 const cartListEl = document.getElementById("cart-list");
+const navCountEl = document.getElementById("nav-count");
+const navTotalEl = document.getElementById("nav-total");
 
 let selectedCount = 0;
 let totalPrice = 0;
@@ -37,6 +39,8 @@ addButtons.forEach((btn) => {
 
         if (totalPriceEl) {
             totalPriceEl.textContent = totalPrice;
+            navCountEl.textContent = selectedCount;
+            navTotalEl.textContent = totalPrice;
         }
     });
 });
@@ -54,6 +58,8 @@ if (clearBtn) {
         }
         if (totalPriceEl) {
             totalPriceEl.textContent = "0";
+            navCountEl.textContent = "0";
+            navTotalEl.textContent = "0";
         }
     });
 }
